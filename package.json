@@ -1,0 +1,40 @@
+{
+  "name": "@yagzyr/env-safe",
+  "version": "1.0.0",
+  "description": "Production-ready, opinionated CLI tool for validating .env files",
+  "main": "dist/cli.js",
+  "bin": {
+    "env-safe": "./bin/env-safe"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test dist/tests/*.test.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "env",
+    "environment",
+    "validation",
+    "dotenv",
+    "cli",
+    "production",
+    "security"
+  ],
+  "author": "ygzyr",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ygzyr/env-safe.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ygzyr/env-safe/issues"
+  },
+  "homepage": "https://github.com/ygzyr/env-safe#readme",
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
